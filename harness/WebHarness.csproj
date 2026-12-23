@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Coverage harness for the web Smart Ring. Compiles the plugin's own catalog code (no copies), so the
+       numbers here are exactly what the plugin would produce. Needs the ActionBroker helper running. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Loupedeck.MenuActionsPlugin.Harness</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../plugin/MenuActionsPlugin/src/Helpers/MenuCatalog.cs" Link="Plugin/MenuCatalog.cs" />
+    <Compile Include="../plugin/MenuActionsPlugin/src/Helpers/WebCatalog.cs" Link="Plugin/WebCatalog.cs" />
+    <Compile Include="../plugin/MenuActionsPlugin/src/Helpers/IconMapper.cs" Link="Plugin/IconMapper.cs" />
+  </ItemGroup>
+</Project>
